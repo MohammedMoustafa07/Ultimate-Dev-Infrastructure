@@ -8,6 +8,7 @@
 | `api-fastapi.md` | API بـFastAPI و PostgreSQL |
 | `desktop-tauri.md` | برنامج سطح مكتب بـTauri |
 | `mobile-expo.md` | تطبيق موبايل بـExpo |
+| `dotnet-core.md` | حل .NET نظيف: Domain + Application + اختبارات |
 
 ## طريقة الاستخدام
 
