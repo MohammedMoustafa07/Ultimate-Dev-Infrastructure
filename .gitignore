@@ -1,0 +1,34 @@
+# مكتبات ومخرجات البناء
+node_modules/
+dist/
+build/
+.next/
+out/
+.turbo/
+coverage/
+
+# بيئات بايثون
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# أسرار ومفاتيح، ممنوع تترفع
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*credentials*
+
+# ملفات النظام والمحرر
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# قواعد بيانات محلية
+*.db
+*.sqlite
+*.sqlite3
